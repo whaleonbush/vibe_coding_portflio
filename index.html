@@ -1,16 +1,109 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Document</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <h1>Hello World</h1>
-        <p>코알누의 첫번쨰 바이브 코딩 강의 입니다</p>
-        <button>Click me</button>
-        <script src="main.js"></script> 
-    </body>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VIBE-CODING — Design Software</title>
 
-    </html>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Archivo:wght@800;900&display=swap"
+        rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="page">
+        <!-- ========== TOP NAVIGATION ========== -->
+        <header class="navbar">
+            <nav class="nav-pill" aria-label="Main">
+                <ul class="nav-links">
+                    <li><a href="#services" class="active">Taeuk Kang</a></li>
+                    <li><a href="https://github.com/whaleonbush/vibe_coding_portflio" target="_blank" rel="noopener noreferrer">Github</a></li>
+                    <li><a href="https://noona-study-website.netlify.app/study/69f4bf984b90e9f1375c6ac5" target="_blank" rel="noopener noreferrer">과제</a></li>
+                    <li><a href="https://app.slack.com/client/T02EJ0BL16H/C02EE84B370" target="_blank" rel="noopener noreferrer">Slack</a></li>
+                    <li><a href="https://discord.com/channels/1354681197518782496/1499785690093850714" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://codingnoona.thinkific.com/enrollments" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                    코알누 강의 Start
+                    <span class="btn-arrow" aria-hidden="true">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12h14M13 5l7 7-7 7" stroke="currentColor" stroke-width="2.2"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                </a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </header>
+
+        <!-- Mobile drop-down menu -->
+        <div class="mobile-menu" id="mobileMenu" hidden>
+            <ul>
+                <li><a href="#services">Services</a></li>
+                <li><a href="https://github.com/whaleonbush/vibe_coding_portflio" target="_blank" rel="noopener noreferrer">Github</a></li>
+                <li><a href="https://noona-study-website.netlify.app/study/69f4bf984b90e9f1375c6ac5" target="_blank" rel="noopener noreferrer">과제</a></li>
+                <li><a href="https://app.slack.com/client/T02EJ0BL16H/C02EE84B370" target="_blank" rel="noopener noreferrer">Slack</a></li>
+                <li><a href="https://discord.com/channels/1354681197518782496/1499785690093850714" target="_blank" rel="noopener noreferrer">Discord</a></li>
+                <li><a href="https://codingnoona.thinkific.com/enrollments" target="_blank" rel="noopener noreferrer" class="btn-primary mobile-cta">코알누 강의 Start →</a></li>
+            </ul>
+        </div>
+
+        <!-- ========== HERO ========== -->
+        <main class="hero">
+            <h1 class="hero-title" aria-label="VIBE-CODING">
+                <span>VIBE-CODING</span>
+            </h1>
+
+            <div class="hero-image-wrap">
+                <img
+                    src="assets/hero-3d.png"
+                    alt="3D abstract sphere with chrome and green liquid"
+                    class="hero-image"
+                />
+            </div>
+
+            <!-- Hero overlay info -->
+            <div class="hero-meta">
+                <!-- Right: feature list -->
+                <ul class="features">
+                    <li><span>html</span><em>/01</em></li>
+                    <li><span>css</span><em>/02</em></li>
+                    <li><span>javascript</span><em>/03</em></li>
+                </ul>
+            </div>
+
+            <!-- Bottom row: description + CTA bubble -->
+            <div class="hero-bottom">
+                <p class="hero-desc">
+                    The vibe-coding<br />
+                    makes you much more creative<br />
+                    with AI tools and built-in<br />
+                    graphics
+                    <span class="dotted-line" aria-hidden="true"></span>
+                </p>
+
+                <a href="#how" class="how-bubble">
+                    <span class="how-text">
+                        <span class="play-icon" aria-hidden="true">▶</span> How<br />
+                        Vibe coding<br />
+                        works?
+                    </span>
+                </a>
+            </div>
+        </main>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
